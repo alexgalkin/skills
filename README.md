@@ -7,6 +7,7 @@ Personal agent skills for Claude Code and other agents supported by the [skills 
 | Skill | Description |
 | --- | --- |
 | [`commit-n-push`](commit-n-push/SKILL.md) | Commit the current working-tree changes (signed) and push them to the checked-out feature branch and its open PR. |
+| [`rename-session`](rename-session/SKILL.md) | Derive a session name from the checked-out git branch (ticket id first, "fix" kept for fix branches) and hand back the `/rename` line to run. |
 
 ## Setup
 
