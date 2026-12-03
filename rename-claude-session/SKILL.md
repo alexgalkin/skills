@@ -1,6 +1,6 @@
 ---
-name: rename-session
-description: Derive a session name from the checked-out git branch (ticket id first, "fix" kept for fix branches) and hand the user the /rename line to run. Use when the user types /rename-session or asks to name the session after the branch.
+name: rename-claude-session
+description: Derive a session name from the checked-out git branch (ticket id first, "fix" kept for fix branches) and hand the user the /rename line to run. Use when the user types /rename-claude-session or asks to name the session after the branch.
 argument-hint: "[branch] (default: current branch)"
 allowed-tools: Bash(bash:*), Bash(git branch:*), Bash(git rev-parse:*)
 ---
